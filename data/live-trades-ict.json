@@ -20,7 +20,9 @@
     "takeProfit": 58868,
     "takeProfit2": 58316,
     "stopLoss": 59585.6,
-    "orderId": "4141067473611583489"
+    "orderId": "4141067473611583489",
+    "lastSize": 0.12,
+    "peakSize": 0.12
   },
   "trades": [
     {
