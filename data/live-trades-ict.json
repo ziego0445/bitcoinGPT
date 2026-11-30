@@ -4,7 +4,24 @@
   "startingBalance": 30.87732194920962,
   "currentBalance": 24.372966131525178,
   "startedAt": 1789045358687,
-  "openPosition": null,
+  "openPosition": {
+    "pattern": "ict-fvg",
+    "direction": "SHORT",
+    "mssType": "BOS",
+    "leverage": 10,
+    "size": 23.15431782494892,
+    "entryTime": 1796060717839,
+    "entryPrice": 59022.9,
+    "firstEntryPrice": 59022.9,
+    "riskPerUnit": 888.5,
+    "trancheSize": "0.13",
+    "tranchesFilled": 1,
+    "signalCandleTime": 1796059800000,
+    "takeProfit": 58117.1,
+    "takeProfit2": 56340.1,
+    "stopLoss": 60427.2,
+    "orderId": "4145929173988995073"
+  },
   "trades": [
     {
       "pattern": "ict-fvg",
