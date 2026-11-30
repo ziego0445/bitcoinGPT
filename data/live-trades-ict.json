@@ -11,18 +11,18 @@
     "leverage": 10,
     "size": 20.1048887635027,
     "entryTime": 1796013029345,
-    "entryPrice": 60303.55,
+    "entryPrice": 60385.7,
     "firstEntryPrice": 60217.2,
     "riskPerUnit": 400.09999999999854,
     "trancheSize": "0.11",
-    "tranchesFilled": 2,
+    "tranchesFilled": 3,
     "signalCandleTime": 1796012100000,
     "takeProfit": 59829.8,
     "takeProfit2": 59029.600000000006,
     "stopLoss": 60870.06,
     "orderId": "4144329013659889665",
-    "lastSize": 0.22,
-    "peakSize": 0.22
+    "lastSize": 0.33,
+    "peakSize": 0.33
   },
   "trades": [
     {
