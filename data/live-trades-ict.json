@@ -2,7 +2,7 @@
   "mode": "live",
   "strategy": "ict-fvg",
   "startingBalance": 30.87732194920962,
-  "currentBalance": 21.163040803687053,
+  "currentBalance": 21.37500158568706,
   "startedAt": 1789045358687,
   "openPosition": {
     "pattern": "ict-fvg",
@@ -21,8 +21,20 @@
     "takeProfit2": 59029.600000000006,
     "stopLoss": 60870.06,
     "orderId": "4144329013659889665",
-    "lastSize": 0.33,
-    "peakSize": 0.33
+    "lastSize": 0.28,
+    "peakSize": 0.33,
+    "balanceBefore": 21.163040803687053,
+    "partialExits": [
+      {
+        "time": 1796023403917,
+        "price": 59829.8,
+        "size": 0.05,
+        "tag": "tp1",
+        "pnlUsdt": 0.27196701999999995
+      }
+    ],
+    "realizedPnlUsdt": 0.27196701999999995,
+    "addsClosed": true
   },
   "trades": [
     {
