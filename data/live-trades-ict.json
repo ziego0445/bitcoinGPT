@@ -2,40 +2,9 @@
   "mode": "live",
   "strategy": "ict-fvg",
   "startingBalance": 30.87732194920962,
-  "currentBalance": 24.87103719452518,
+  "currentBalance": 23.84422634589444,
   "startedAt": 1789045358687,
-  "openPosition": {
-    "pattern": "ict-fvg",
-    "direction": "SHORT",
-    "mssType": "BOS",
-    "leverage": 10,
-    "size": 23.15431782494892,
-    "entryTime": 1796060717839,
-    "entryPrice": 59022.9,
-    "firstEntryPrice": 59022.9,
-    "riskPerUnit": 888.5,
-    "trancheSize": "0.13",
-    "tranchesFilled": 1,
-    "signalCandleTime": 1796059800000,
-    "takeProfit": 58117.1,
-    "takeProfit2": 56340.1,
-    "stopLoss": 60427.2,
-    "orderId": "4145929173988995073",
-    "lastSize": 0.07,
-    "peakSize": 0.13,
-    "balanceBefore": 24.372966131525178,
-    "partialExits": [
-      {
-        "time": 1796066317530,
-        "price": 58117.1,
-        "size": 0.06,
-        "tag": "tp1",
-        "pnlUsdt": 0.536505948
-      }
-    ],
-    "realizedPnlUsdt": 0.536505948,
-    "addsClosed": true
-  },
+  "openPosition": null,
   "trades": [
     {
       "pattern": "ict-fvg",
@@ -467,6 +436,22 @@
       "balanceAfter": 24.372966131525178,
       "orderId": "4144329013659889665",
       "exitOrderId": "4144390437899792385"
+    },
+    {
+      "pattern": "ict-fvg",
+      "direction": "SHORT",
+      "mssType": "BOS",
+      "leverage": 10,
+      "entryTime": 1796060717839,
+      "entryPrice": 59022.9,
+      "exitTime": 1796091621900,
+      "exitPrice": 59378.01538461539,
+      "exitReason": "stop-loss",
+      "pnlPct": -6.016569579186895,
+      "balanceBefore": 24.372966131525178,
+      "balanceAfter": 23.84422634589444,
+      "orderId": "4145929173988995073",
+      "exitOrderId": "4146966142168788997"
     }
   ]
 }
