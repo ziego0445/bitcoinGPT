@@ -17,7 +17,8 @@
     "takeProfit": null,
     "exitAt": 1796279400000,
     "stopLoss": 55790.132,
-    "orderId": "1512255885781143554"
+    "orderId": "1512255885781143554",
+    "timeExitSent": true
   },
   "trades": [
     {
