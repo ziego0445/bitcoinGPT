@@ -1,24 +1,9 @@
 {
   "mode": "live",
   "startingBalance": 30.047330594148,
-  "currentBalance": 28.092754016374,
+  "currentBalance": 19.379038936374,
   "startedAt": 1789045358687,
-  "openPosition": {
-    "pattern": "panic-climax",
-    "score": 9,
-    "leverage": 10,
-    "size": 26.6881163095,
-    "entryTime": 1796291123958,
-    "entryPrice": 54004.4,
-    "positionSize": "0.0049",
-    "sizeTier": 3,
-    "drop": 0.0897262831375478,
-    "signalCandleTime": 1796290200000,
-    "takeProfit": null,
-    "exitAt": 1796294700000,
-    "stopLoss": 52261.757,
-    "orderId": "1512320074268708864"
-  },
+  "openPosition": null,
   "trades": [
     {
       "pattern": "double-bottom",
@@ -506,6 +491,21 @@
       "orderId": "1512255885781143554",
       "exitOrderId": "1512270987343335425",
       "exitKind": "time-exit"
+    },
+    {
+      "pattern": "panic-climax",
+      "score": 9,
+      "leverage": 10,
+      "entryTime": 1796291123958,
+      "entryPrice": 54004.4,
+      "exitTime": 1796291656203,
+      "exitPrice": 52268.6,
+      "exitReason": "stop-loss",
+      "pnlPct": -32.141825480886794,
+      "balanceBefore": 28.092754016374,
+      "balanceAfter": 19.379038936374,
+      "orderId": "1512320074268708864",
+      "exitOrderId": "1512322306645069828"
     }
   ]
 }
