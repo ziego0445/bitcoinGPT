@@ -3,7 +3,22 @@
   "startingBalance": 30.047330594148,
   "currentBalance": 28.287251864374,
   "startedAt": 1789045358687,
-  "openPosition": null,
+  "openPosition": {
+    "pattern": "panic-climax",
+    "score": 3.5,
+    "leverage": 10,
+    "size": 8.957629755666668,
+    "entryTime": 1796275820220,
+    "entryPrice": 57390.1,
+    "positionSize": "0.0015",
+    "sizeTier": 1,
+    "drop": 0.035296880241529716,
+    "signalCandleTime": 1796274900000,
+    "takeProfit": null,
+    "exitAt": 1796279400000,
+    "stopLoss": 55790.132,
+    "orderId": "1512255885781143554"
+  },
   "trades": [
     {
       "pattern": "double-bottom",
